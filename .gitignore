@@ -1,0 +1,15 @@
+# Compiled Java class files
+*.class
+
+# Package / archive files
+*.jar
+*.war
+*.ear
+
+# Logs and temporary files
+*.log
+hs_err_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
